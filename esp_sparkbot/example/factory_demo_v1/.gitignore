@@ -1,0 +1,13 @@
+sdkconfig.companion
+sdkconfig.companion.old
+build_companion/
+dependencies.lock.pre_companion
+sdkconfig.diagnostic
+sdkconfig.diagnostic.old
+build_diagnostic/
+sdkconfig.debugusb
+sdkconfig.debugusb.old
+build_debugusb/
+sdkconfig.optimized
+sdkconfig.optimized.old
+build_optimized/

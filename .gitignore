@@ -1,0 +1,17 @@
+**/__pycache__/
+*.pyc
+*.db
+*.db-*
+.env
+.env.*
+.device-token
+.test-network.json
+**/sdkconfig
+**/sdkconfig.*.old
+**/build*/
+**/managed_components/
+**/logs/
+**/voice_samples/
+**/voiceprints/
+**/.speaker_assets/
+**/.speaker_deps/
